@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Sistem Guru Wali</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="dashboard-page">
+
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <h2>Sistem Guru Wali Murid</h2>
+      <p>SMK Negeri 1 Simpang Alahan Mati</p>
+      <button id="logout" class="logout-btn">Logout</button>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#" class="active" data-section="dashboard">Dashboard</a></li>
+        <li><a href="#" data-section="data-murid">Data Murid Wali</a></li>
+        <li><a href="#" data-section="absensi-murid">Absensi Murid</a></li>
+        <li><a href="#" data-section="presensi-mingguan">Presensi Mingguan</a></li>
+        <li><a href="#" data-section="presensi-guru">Presensi Guru Wali</a></li>
+        <li><a href="#" data-section="target-murid">Target Murid</a></li>
+        <li><a href="#" data-section="laporan-perkembangan">Laporan Perkembangan</a></li>
+        <li><a href="#" data-section="konsultasi-murid">Konsultasi Murid</a></li>
+        <li><a href="#" data-section="komunikasi-ortu">Komunikasi Ortu</a></li>
+        <li><a href="#" data-section="jurnal-guru">Jurnal Guru</a></li>
+        <li><a href="#" data-section="pelanggaran-murid">Pelanggaran Murid</a></li>
+        <li><a href="#" data-section="prestasi-murid">Prestasi Murid</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <section id="dashboard" class="section active">
+      <h1>Dashboard</h1>
+      <div class="cards">
+        <div class="card animate-fade-in">Total Master Murid: <strong>0</strong></div>
+        <div class="card animate-fade-in">Murid Aktif (Wali): <strong>0</strong></div>
+        <div class="card animate-fade-in">Kehadiran Hari Ini: <strong>0%</strong></div>
+        <div class="card animate-fade-in">Konsultasi Bulan Ini: <strong>0</strong></div>
+        <div class="card animate-fade-in">Pelanggaran Bulan Ini: <strong>0</strong></div>
+        <div class="card animate-fade-in">Prestasi Bulan Ini: <strong>0</strong></div>
+      </div>
+    </section>
+
+    <section id="data-murid" class="section">
+      <h1>Data Murid Wali</h1>
+      <button id="add-murid-btn" class="add-btn">Tambah Murid</button>
+      <table class="user-table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nama</th>
+            <th>Kelas</th>
+            <th>Status</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="murid-list">
+        </tbody>
+      </table>
+    </section>
+
+    <section id="absensi-murid" class="section">
+      <h1>Absensi Murid</h1>
+      <button id="add-absensi-btn" class="add-btn">Tambah Absensi</button>
+      <table class="user-table">
+        <thead>
+          <tr>
+            <th>Tanggal</th>
+            <th>Nama Murid</th>
+            <th>Status</th>
+            <th>Keterangan</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="absensi-list">
+        </tbody>
+      </table>
+    </section>
+
+    <section id="presensi-mingguan" class="section">
+      <h1>Presensi Mingguan</h1>
+      <button id="add-presensi-mingguan-btn" class="add-btn">Tambah Presensi Mingguan</button>
+      <table class="user-table">
+        <thead>
+          <tr>
+            <th>Minggu</th>
+            <th>Nama Murid</th>
+            <th>Hadir</th>
+            <th>Izin</th>
+            <th>Sakit</th>
+            <th>Alpha</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="presensi-mingguan-list">
+        </tbody>
+      </table>
+    </section>
+
+    <section id="presensi-guru" class="section">
+      <h1>Presensi Guru Wali</h1>
+      <button id="add-presensi-guru-btn" class="add-btn">Tambah Presensi Guru</button>
+      <table class="user-table">
+        <thead>
+          <tr>
+            <th>Tanggal</th>
+            <th>Nama Guru</th>
+            <th>Status</th>
+            <th>Keterangan</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="presensi-guru-list">
+        </tbody>
+      </table>
+    </section>
+
+    <section id="target-murid" class="section">
+      <h1>Target Murid</h1>
+      <button id="add-target-btn" class="add-btn">Tambah Target</button>
+      <table class="user-table">
+        <thead>
+          <tr>
+            <th>Nama Murid</th>
+            <th>Target Akademik</th>
+            <th>Target Non-Akademik</th>
+            <th>Status</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="target-list">
+        </tbody>
+      </table>
+    </section>
+
+    <section id="laporan-perkembangan" class="section">
+      <h1>Laporan Perkembangan</h1>
+      <button id="add-laporan-btn" class="add-btn">Tambah Laporan</button>
+      <table class="user-table">
+        <thead>
+          <tr>
+            <th>Nama Murid</th>
+            <th>Tanggal</th>
+            <th>Perkembangan</th>
+            <th>Catatan</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="laporan-list">
+        </tbody>
+      </table>
+    </section>
+
+    <section id="konsultasi-murid" class="section">
+      <h1>Konsultasi Murid</h1>
+      <button id="add-konsultasi-btn" class="add-btn">Tambah Konsultasi</button>
+      <table class="user-table">
+        <thead>
+          <tr>
+            <th>Nama Murid</th>
+            <th>Tanggal</th>
+            <th>Topik</th>
+            <th>Hasil</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="konsultasi-list">
+        </tbody>
+      </table>
+    </section>
+
+    <section id="komunikasi-ortu" class="section">
+      <h1>Komunikasi Ortu</h1>
+      <button id="add-komunikasi-btn" class="add-btn">Tambah Komunikasi</button>
+      <table class="user-table">
+        <thead>
+          <tr>
+            <th>Nama Murid</th>
+            <th>Tanggal</th>
+            <th>Jenis Komunikasi</th>
+            <th>Isi Pesan</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="komunikasi-list">
+        </tbody>
+      </table>
+    </section>
+
+    <section id="jurnal-guru" class="section">
+      <h1>Jurnal Guru</h1>
+      <button id="add-jurnal-btn" class="add-btn">Tambah Jurnal</button>
+      <table class="user-table">
+        <thead>
+          <tr>
+            <th>Tanggal</th>
+            <th>Aktivitas</th>
+            <th>Catatan</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="jurnal-list">
+        </tbody>
+      </table>
+    </section>
+
+    <section id="pelanggaran-murid" class="section">
+      <h1>Pelanggaran Murid</h1>
+      <button id="add-pelanggaran-btn" class="add-btn">Tambah Pelanggaran</button>
+      <table class="user-table">
+        <thead>
+          <tr>
+            <th>Nama Murid</th>
+            <th>Tanggal</th>
+            <th>Jenis Pelanggaran</th>
+            <th>Sanksi</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="pelanggaran-list">
+        </tbody>
+      </table>
+    </section>
+
+    <section id="prestasi-murid" class="section">
+      <h1>Prestasi Murid</h1>
+      <button id="add-prestasi-btn" class="add-btn">Tambah Prestasi</button>
+      <table class="user-table">
+        <thead>
+          <tr>
+            <th>Nama Murid</th>
+            <th>Tanggal</th>
+            <th>Jenis Prestasi</th>
+            <th>Deskripsi</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="prestasi-list">
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- Custom Modal for Notifications -->
+  <div id="custom-modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <i id="modal-icon" class="fas"></i>
+        <span id="modal-title"></span>
+      </div>
+      <p id="modal-message"></p>
+      <div class="modal-buttons">
+        <button id="modal-yes" class="btn-yes">Ya</button>
+        <button id="modal-no" class="btn-no">Tidak</button>
+        <button id="modal-ok" class="btn-ok">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="dashboard-script.js"></script>
+</body>
+</html>

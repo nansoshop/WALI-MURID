@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Sistem Guru Wali</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="login-page">
+
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="loading-content">
+      <img src="logo.png" alt="Logo Sekolah" class="loading-logo">
+      <h2>Sistem Guru Wali</h2>
+      <p>SMK Negeri 1 Simpang Alahan Mati</p>
+      <div class="loading-spinner"></div>
+    </div>
+  </div>
+
+  <div class="login-container">
+    <img src="logo.png" alt="Logo Sekolah" class="logo">
+
+    <h1>Sistem Guru Wali</h1>
+    <p>SMK Negeri 1 Simpang Alahan Mati</p>
+
+    <form id="loginForm">
+      <input type="text" id="username" placeholder="Username" required>
+      <input type="password" id="password" placeholder="Password" required>
+      <select id="user-role" required style="width: 95%; padding: 10px; margin: 8px 0; border: 1px solid #ccc; border-radius: 8px;">
+        <option value="">Pilih Role</option>
+        <option value="admin">Admin</option>
+        <option value="guru_wali">Guru Wali</option>
+      </select>
+      <button type="submit">Login</button>
+    </form>
+
+    <div class="social-media">
+      <a href="https://www.facebook.com/@smkn1simpangalah" class="facebook" title="facebook"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.instagram.com/smkn1simpangalah" class="instagram" title="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="https://wa.me/6285763836851" class="whatsapp" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://www.youtube.com/@smkn1simpangalah" class="youtube" title="YouTube"><i class="fab fa-youtube"></i></a>
+    </div>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>
